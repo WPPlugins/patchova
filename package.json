@@ -1,0 +1,23 @@
+{
+  "name": "patchova",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reviews WordPress plugin updates before they install.",
+  "license": "GPL-2.0-or-later",
+  "scripts": {
+    "build": "wp-scripts build",
+    "start": "wp-scripts start",
+    "lint:js": "wp-scripts lint-js src",
+    "test:php": "php tests/run.php && php tests/attacks.php && php -d memory_limit=128M tests/limits.php",
+    "plugin-zip": "wp-scripts plugin-zip"
+  },
+  "files": [
+    "patchova.php",
+    "readme.txt",
+    "includes",
+    "build"
+  ],
+  "devDependencies": {
+    "@wordpress/scripts": "^30.0.0"
+  }
+}
